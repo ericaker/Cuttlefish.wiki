@@ -19,6 +19,14 @@ Starting at newly fertilized egg, show the development, egg hatching, growing th
 ### Disease
 How does the cuttlefish react to being sick, select several diseases and simulate them and what behavior changes as a result of disease.
 
+## Food
+
+### Food Tank
+Create a second aquarium where food is grown, ghost crabs, krill, other crustations.
+
+### Food Fight
+Live food fights back, or takes evasive action. Need to create model of food and behavior of food.
+
 ## Micro to Macro
 What are some of the observable issues that can be seen when there is a change at the micro level in the DNA, RNA, or chemical level.
 
