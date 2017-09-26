@@ -16,8 +16,7 @@ Virtual model of biocurious tank
 ### Bounds do this and nothing more
 Prevent "Feature Creep"
 
-Virtual Aquarium
-
+    Virtual Aquarium
     Skybox 
     Environment
     Physical model
@@ -28,16 +27,19 @@ Virtual Aquarium
     Swim
 	
 ### Constraints
-Development environment
-Free version of Unity
-C# for scripting virtual studio
-Blender
-15 frames per second
-Run on small memory system (what size)
-Display type (GPU?)
+
+  Development environment
+  Free version of Unity
+  C# for scripting virtual studio
+  Blender for model generation
+  15 frames per second
+  Run on small memory system (what size)
+  Display types (GPU?)
 	
 ### Risks
+
 Skeleton doesn’t work. Create skeleton in Blender and create motion (action) in Blender, call in Unity.
+
 Motion coordination, all motion works together.
 
 ### Target
