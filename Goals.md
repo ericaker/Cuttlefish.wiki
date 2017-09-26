@@ -17,14 +17,15 @@ Virtual model of biocurious tank
 Prevent "Feature Creep"
 
 Virtual Aquarium
-Skybox 
-Environment
-Physical model
-“Skeleton”
-“Muscle”
-Skin
-Behavior
-Swim
+
+    Skybox 
+    Environment
+    Physical model
+    “Skeleton”
+    “Muscle”
+    Skin
+    Behavior
+    Swim
 	
 ### Constraints
 Development environment
